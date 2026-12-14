@@ -96,6 +96,7 @@ Commercial Life Sciences DMS and eQMS platforms combine document management with
 | [Scilife](https://www.scilife.io/) | Scilife | **$35 Million Valuation** ($8M Revenue) | $350 / month (Starter Pack up to 5 users) | 14-day free trial (No Credit Card required) | Life Sciences QMS | Document management, training, quality and compliance |
 | [SimplerQMS](https://www.simplerqms.com/) | SimplerQMS | **$25 Million Valuation** ($5M Revenue) | $55 / user / month (All-in-One Cloud) | 14-day guided trial environment | Cloud QMS | Document control, training, CAPA, change management |
 | [Qualsys](https://www.qualsys.co.uk/) | Qualsys / Ideagen | **$20 Million Valuation** ($8M Revenue) | $50 / user / month (Module Tier) | 14-day evaluation environment | Quality Management | Document control, quality workflows, training and audits |
+| [Docbyte Vault](https://www.docbyte.com/the-docbyte-vault/) | [Docbyte](https://www.docbyte.com/) | Not publicly disclosed | Contact for pricing | No public trial listed | Long-term eArchiving for life sciences | Preserves GxP-relevant records and their evidence for governed retention and controlled retrieval |
 
 Veeva describes QualityDocs as a regulated quality-content-management solution that manages content through its lifecycle, including procedures, policies, work instructions, quality agreements and batch-related documentation. 📄
 
